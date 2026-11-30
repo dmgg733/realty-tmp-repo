@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
+  <generation-date>2026-11-30T18:10:36+03:00</generation-date>
+  <offer internal-id="1">
+    <url>http://127.0.0.1:5000/object/1</url>
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-11-30T18:10:36+03:00</creation-date>
+    <location>
+      <country>Россия</country>
+      <region>Московская область</region>
+      <locality-name>Балашиха</locality-name>
+      <address>ул. Трубецкая, стр. 8</address>
+      <latitude>55.833230</latitude>
+      <longitude>37.953190</longitude>
+    </location>
+    <sales-agent>
+      <phone>+79956281401</phone>
+      <category>owner</category>
+    </sales-agent>
+    <price>
+      <value>5552358</value>
+      <currency>RUB</currency>
+    </price>
+    <deal-status>вторичная продажа</deal-status>
+    <area>
+      <value>23.7</value>
+      <unit>кв. м</unit>
+    </area>
+    <studio>true</studio>
+    <floor>2</floor>
+    <floors-total>25</floors-total>
+    <building-type>монолит</building-type>
+    <ceiling-height>2.6</ceiling-height>
+    <description>Продаётся студия №6, площадью 23,72 м², на 2 этаже в ЖК «Гранель Пехра» корпус 8. Стоимость - от 5 552 358 руб. Квартира без отделки, планировка односторонняя, окна во двор.
+
+Квартиры в жилом комплексе «Гранель Пехра» в северной части Балашихи от застройщика.
+
+«Гранель Пехра» - современный жилой комплекс, расположенный всего в 8 км от МКАД по Щёлковскому шоссе. Проект сочетает преимущества развитой городской среды и природного окружения: рядом находятся лесные массивы, водоёмы и прогулочные зоны. На территории уже работают детские сады, школа искусств, поликлиника и объекты повседневной инфраструктуры.
+
+Комплекс объединяет 12 монолитных домов переменной этажности и формирует полноценную среду для комфортной жизни. Архитектурная концепция сочетает современные урбанистические решения, выразительные фасады и продуманную организацию пространства. Дома расположены таким образом, чтобы во дворах было больше естественного света, а жители могли наслаждаться уютной и приватной атмосферой.
+
+Транспортная доступность позволяет быстро добраться как до Москвы, так и до ключевых объектов Балашихи. До станции метро «Щёлковская» можно доехать примерно за 25 минут на автомобиле, до железнодорожной станции Балашиха - за 11 минут. Близость Щёлковского шоссе обеспечивает удобный выезд в сторону столицы и других районов Подмосковья.
+
+На территории комплекса предусмотрена развитая инфраструктура для комфортной жизни всей семьи. Проект включает школу на 1500 учащихся, четыре детских сада и три поликлиники. На первых этажах домов располагаются магазины, кафе, салоны красоты, пункты выдачи заказов и другие сервисы, необходимые каждый день.
+
+Особое внимание уделено благоустройству территории. Просторные дворы объединяют детские игровые площадки, спортивные зоны и места для отдыха. Озеленение, прогулочные маршруты и продуманное зонирование создают комфортную среду для прогулок, активного образа жизни и спокойного отдыха рядом с домом.
+
+Для жителей предусмотрены стильные лобби с современным дизайном и зонами ожидания с мягкой мебелью. Входные группы адаптированы для маломобильных жителей и семей с детьми, а современные лифты обеспечивают дополнительный комфорт в повседневной жизни.
+
+В комплексе представлен широкий выбор квартир - от компактных студий до просторных трёхкомнатных вариантов. Многие планировки предусматривают возможность гибкой организации пространства, позволяя адаптировать квартиру под индивидуальные потребности семьи. Также доступны квартиры с балконами и лоджиями.
+
+Особенности комплекса:
+• Природное окружение с лесами и водоёмами рядом
+• Школа на 1500 мест, четыре детских сада и три поликлиники
+• Благоустроенные дворы с игровыми и спортивными зонами
+• Разнообразные планировки квартир
+
+Расположение комплекса:
+• 8 км от МКАД по Щёлковскому шоссе
+• 25 минут на автомобиле до метро «Щёлковская»
+• 11 минут на автомобиле до станции «Балашиха»</description>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/1/9c27c6ceee64d62e.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/1/f6b9d0427817915e.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/1/746cd63ece2eac48.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/1/8fd53799fb95f3b0.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/1/b4ee7fd3eac89334.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/1/a86f35c7c9884181.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/1/2c852c8912ff4844.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/1/6219f8bda6b720d9.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/1/68d88b35fa895375.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/1/5e12f2f2f4e24d5c.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/1/d6e5d6a6146d88c0.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/1/bef5c8b80e172fb2.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/1/06b63fd644cc8e35.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/1/732b867d0f8288f3.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/1/efab8cd8a403fd5c.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/1/b079b020a56b7f5d.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/1/459f2f34a2eb7591.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/1/9d5ef0fc618dc197.jpg</image>
+  </offer>
+</realty-feed>
