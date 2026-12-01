@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-01T19:09:51+03:00</generation-date>
+  <generation-date>2026-12-01T19:47:55+03:00</generation-date>
   <offer internal-id="1">
     <url>http://127.0.0.1:5000/object/1</url>
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-01T19:09:51+03:00</creation-date>
+    <creation-date>2026-12-01T19:47:55+03:00</creation-date>
     <location>
       <country>Россия</country>
       <region>Московская область</region>
@@ -85,7 +85,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-01T19:09:51+03:00</creation-date>
+    <creation-date>2026-12-01T19:47:55+03:00</creation-date>
     <location>
       <country>Россия</country>
       <region>Московская область</region>
@@ -158,13 +158,14 @@
     <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/2/2f2029f320fe683a.jpg</image>
     <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/2/c980e0340c786251.jpg</image>
     <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/2/9d5ef0fc618dc197.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/2/1827fed2685ef0c6.jpg</image>
   </offer>
   <offer internal-id="3">
     <url>http://127.0.0.1:5000/object/3</url>
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-01T19:09:51+03:00</creation-date>
+    <creation-date>2026-12-01T19:47:55+03:00</creation-date>
     <location>
       <country>Россия</country>
       <region>Московская область</region>
@@ -243,7 +244,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-01T19:09:51+03:00</creation-date>
+    <creation-date>2026-12-01T19:47:55+03:00</creation-date>
     <location>
       <country>Россия</country>
       <region>Московская область</region>
@@ -322,7 +323,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-01T19:09:51+03:00</creation-date>
+    <creation-date>2026-12-01T19:47:55+03:00</creation-date>
     <location>
       <country>Россия</country>
       <region>Московская область</region>
@@ -401,7 +402,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-01T19:09:51+03:00</creation-date>
+    <creation-date>2026-12-01T19:47:55+03:00</creation-date>
     <location>
       <country>Россия</country>
       <region>Московская область</region>
@@ -480,7 +481,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-01T19:09:51+03:00</creation-date>
+    <creation-date>2026-12-01T19:47:55+03:00</creation-date>
     <location>
       <country>Россия</country>
       <region>Московская область</region>
@@ -559,7 +560,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-01T19:09:51+03:00</creation-date>
+    <creation-date>2026-12-01T19:47:55+03:00</creation-date>
     <location>
       <country>Россия</country>
       <region>Московская область</region>
@@ -638,7 +639,7 @@
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
-    <creation-date>2026-12-01T19:09:51+03:00</creation-date>
+    <creation-date>2026-12-01T19:47:55+03:00</creation-date>
     <location>
       <country>Россия</country>
       <region>Московская область</region>
@@ -711,5 +712,243 @@
     <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/9/4b5729f42749b0fc.jpg</image>
     <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/9/ea2e3f19a49849ae.jpg</image>
     <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/9/9d5ef0fc618dc197.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/9/45e9b88b52ad1e48.jpg</image>
+  </offer>
+  <offer internal-id="10">
+    <url>http://127.0.0.1:5000/object/10</url>
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-01T19:47:55+03:00</creation-date>
+    <location>
+      <country>Россия</country>
+      <region>Московская область</region>
+      <locality-name>Балашиха</locality-name>
+      <address>ул. Трубецкая, стр. 8</address>
+      <latitude>55.833230</latitude>
+      <longitude>37.953190</longitude>
+    </location>
+    <sales-agent>
+      <phone>+79956281401</phone>
+      <category>owner</category>
+    </sales-agent>
+    <price>
+      <value>6824359</value>
+      <currency>RUB</currency>
+    </price>
+    <deal-status>вторичная продажа</deal-status>
+    <area>
+      <value>32.2</value>
+      <unit>кв. м</unit>
+    </area>
+    <studio>true</studio>
+    <floor>16</floor>
+    <floors-total>25</floors-total>
+    <building-type>монолит</building-type>
+    <ceiling-height>2.6</ceiling-height>
+    <description>Продаётся студия №1321, площадью 32,17 м², на 16 этаже в ЖК «Гранель Пехра» корпус 8. Стоимость - от 6 824 359 руб. Квартира без отделки, планировка односторонняя, окна во двор.
+
+Квартиры в жилом комплексе «Гранель Пехра» в северной части Балашихи от застройщика.
+
+«Гранель Пехра» - современный жилой комплекс, расположенный всего в 8 км от МКАД по Щёлковскому шоссе. Проект сочетает преимущества развитой городской среды и природного окружения: рядом находятся лесные массивы, водоёмы и прогулочные зоны. На территории уже работают детские сады, школа искусств, поликлиника и объекты повседневной инфраструктуры.
+
+Комплекс объединяет 12 монолитных домов переменной этажности и формирует полноценную среду для комфортной жизни. Архитектурная концепция сочетает современные урбанистические решения, выразительные фасады и продуманную организацию пространства. Дома расположены таким образом, чтобы во дворах было больше естественного света, а жители могли наслаждаться уютной и приватной атмосферой.
+
+Транспортная доступность позволяет быстро добраться как до Москвы, так и до ключевых объектов Балашихи. До станции метро «Щёлковская» можно доехать примерно за 25 минут на автомобиле, до железнодорожной станции Балашиха - за 11 минут. Близость Щёлковского шоссе обеспечивает удобный выезд в сторону столицы и других районов Подмосковья.
+
+На территории комплекса предусмотрена развитая инфраструктура для комфортной жизни всей семьи. Проект включает школу на 1500 учащихся, четыре детских сада и три поликлиники. На первых этажах домов располагаются магазины, кафе, салоны красоты, пункты выдачи заказов и другие сервисы, необходимые каждый день.
+
+Особое внимание уделено благоустройству территории. Просторные дворы объединяют детские игровые площадки, спортивные зоны и места для отдыха. Озеленение, прогулочные маршруты и продуманное зонирование создают комфортную среду для прогулок, активного образа жизни и спокойного отдыха рядом с домом.
+
+Для жителей предусмотрены стильные лобби с современным дизайном и зонами ожидания с мягкой мебелью. Входные группы адаптированы для маломобильных жителей и семей с детьми, а современные лифты обеспечивают дополнительный комфорт в повседневной жизни.
+
+В комплексе представлен широкий выбор квартир - от компактных студий до просторных трёхкомнатных вариантов. Многие планировки предусматривают возможность гибкой организации пространства, позволяя адаптировать квартиру под индивидуальные потребности семьи. Также доступны квартиры с балконами и лоджиями.
+
+Особенности комплекса:
+• Природное окружение с лесами и водоёмами рядом
+• Школа на 1500 мест, четыре детских сада и три поликлиники
+• Благоустроенные дворы с игровыми и спортивными зонами
+• Разнообразные планировки квартир
+
+Расположение комплекса:
+• 8 км от МКАД по Щёлковскому шоссе
+• 25 минут на автомобиле до метро «Щёлковская»
+• 11 минут на автомобиле до станции «Балашиха»</description>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/10/9c27c6ceee64d62e.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/10/f6b9d0427817915e.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/10/b04169b374f92671.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/10/773db779864c6d33.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/10/5f15ac06fcee9141.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/10/a86f35c7c9884181.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/10/39c1af595cd103b4.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/10/4c94c5186ee4ee69.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/10/499ec3fc8c6b99ba.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/10/5e12f2f2f4e24d5c.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/10/d6e5d6a6146d88c0.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/10/bef5c8b80e172fb2.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/10/06b63fd644cc8e35.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/10/732b867d0f8288f3.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/10/06e179473a7e9c5a.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/10/f532e2df140ba57d.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/10/911b598dfc789550.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/10/d75e5fce7365a13e.jpg</image>
+  </offer>
+  <offer internal-id="11">
+    <url>http://127.0.0.1:5000/object/11</url>
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-01T19:47:55+03:00</creation-date>
+    <location>
+      <country>Россия</country>
+      <region>Московская область</region>
+      <locality-name>Балашиха</locality-name>
+      <address>ул. Трубецкая, стр. 8</address>
+      <latitude>55.833230</latitude>
+      <longitude>37.953190</longitude>
+    </location>
+    <sales-agent>
+      <phone>+79956281401</phone>
+      <category>owner</category>
+    </sales-agent>
+    <price>
+      <value>6824359</value>
+      <currency>RUB</currency>
+    </price>
+    <deal-status>вторичная продажа</deal-status>
+    <area>
+      <value>32.2</value>
+      <unit>кв. м</unit>
+    </area>
+    <studio>true</studio>
+    <floor>7</floor>
+    <floors-total>25</floors-total>
+    <building-type>монолит</building-type>
+    <ceiling-height>2.6</ceiling-height>
+    <description>Продаётся студия №1250, площадью 32,17 м², на 7 этаже в ЖК «Гранель Пехра» корпус 8. Стоимость - от 6 824 359 руб. Квартира без отделки, планировка односторонняя, окна во двор.
+
+Квартиры в жилом комплексе «Гранель Пехра» в северной части Балашихи от застройщика.
+
+«Гранель Пехра» - современный жилой комплекс, расположенный всего в 8 км от МКАД по Щёлковскому шоссе. Проект сочетает преимущества развитой городской среды и природного окружения: рядом находятся лесные массивы, водоёмы и прогулочные зоны. На территории уже работают детские сады, школа искусств, поликлиника и объекты повседневной инфраструктуры.
+
+Комплекс объединяет 12 монолитных домов переменной этажности и формирует полноценную среду для комфортной жизни. Архитектурная концепция сочетает современные урбанистические решения, выразительные фасады и продуманную организацию пространства. Дома расположены таким образом, чтобы во дворах было больше естественного света, а жители могли наслаждаться уютной и приватной атмосферой.
+
+Транспортная доступность позволяет быстро добраться как до Москвы, так и до ключевых объектов Балашихи. До станции метро «Щёлковская» можно доехать примерно за 25 минут на автомобиле, до железнодорожной станции Балашиха - за 11 минут. Близость Щёлковского шоссе обеспечивает удобный выезд в сторону столицы и других районов Подмосковья.
+
+На территории комплекса предусмотрена развитая инфраструктура для комфортной жизни всей семьи. Проект включает школу на 1500 учащихся, четыре детских сада и три поликлиники. На первых этажах домов располагаются магазины, кафе, салоны красоты, пункты выдачи заказов и другие сервисы, необходимые каждый день.
+
+Особое внимание уделено благоустройству территории. Просторные дворы объединяют детские игровые площадки, спортивные зоны и места для отдыха. Озеленение, прогулочные маршруты и продуманное зонирование создают комфортную среду для прогулок, активного образа жизни и спокойного отдыха рядом с домом.
+
+Для жителей предусмотрены стильные лобби с современным дизайном и зонами ожидания с мягкой мебелью. Входные группы адаптированы для маломобильных жителей и семей с детьми, а современные лифты обеспечивают дополнительный комфорт в повседневной жизни.
+
+В комплексе представлен широкий выбор квартир - от компактных студий до просторных трёхкомнатных вариантов. Многие планировки предусматривают возможность гибкой организации пространства, позволяя адаптировать квартиру под индивидуальные потребности семьи. Также доступны квартиры с балконами и лоджиями.
+
+Особенности комплекса:
+• Природное окружение с лесами и водоёмами рядом
+• Школа на 1500 мест, четыре детских сада и три поликлиники
+• Благоустроенные дворы с игровыми и спортивными зонами
+• Разнообразные планировки квартир
+
+Расположение комплекса:
+• 8 км от МКАД по Щёлковскому шоссе
+• 25 минут на автомобиле до метро «Щёлковская»
+• 11 минут на автомобиле до станции «Балашиха»</description>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/11/9c27c6ceee64d62e.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/11/f6b9d0427817915e.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/11/b04169b374f92671.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/11/8fd53799fb95f3b0.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/11/5f15ac06fcee9141.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/11/a86f35c7c9884181.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/11/2c852c8912ff4844.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/11/4c94c5186ee4ee69.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/11/68d88b35fa895375.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/11/5e12f2f2f4e24d5c.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/11/9ee0926de8e76501.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/11/bef5c8b80e172fb2.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/11/06b63fd644cc8e35.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/11/732b867d0f8288f3.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/11/2aa88ea406f2dea0.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/11/466c509b3eb3369c.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/11/85b8e7bbc1f2003d.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/11/9d5ef0fc618dc197.jpg</image>
+  </offer>
+  <offer internal-id="12">
+    <url>http://127.0.0.1:5000/object/12</url>
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+    <creation-date>2026-12-01T19:47:55+03:00</creation-date>
+    <location>
+      <country>Россия</country>
+      <region>Московская область</region>
+      <locality-name>Балашиха</locality-name>
+      <address>ул. Трубецкая, стр. 8</address>
+      <latitude>55.833230</latitude>
+      <longitude>37.953190</longitude>
+    </location>
+    <sales-agent>
+      <phone>+79956281401</phone>
+      <category>owner</category>
+    </sales-agent>
+    <price>
+      <value>6798079</value>
+      <currency>RUB</currency>
+    </price>
+    <deal-status>вторичная продажа</deal-status>
+    <area>
+      <value>34.5</value>
+      <unit>кв. м</unit>
+    </area>
+    <rooms>1</rooms>
+    <floor>14</floor>
+    <floors-total>25</floors-total>
+    <building-type>монолит</building-type>
+    <ceiling-height>2.6</ceiling-height>
+    <description>Продаётся 1-комнатная квартира №1189, площадью 34,48 м², на 14 этаже в ЖК «Гранель Пехра» корпус 8. Стоимость - от 6 798 079 руб. Квартира без отделки, планировка односторонняя, окна на улицу.
+
+Квартиры в жилом комплексе «Гранель Пехра» в северной части Балашихи от застройщика.
+
+«Гранель Пехра» - современный жилой комплекс, расположенный всего в 8 км от МКАД по Щёлковскому шоссе. Проект сочетает преимущества развитой городской среды и природного окружения: рядом находятся лесные массивы, водоёмы и прогулочные зоны. На территории уже работают детские сады, школа искусств, поликлиника и объекты повседневной инфраструктуры.
+
+Комплекс объединяет 12 монолитных домов переменной этажности и формирует полноценную среду для комфортной жизни. Архитектурная концепция сочетает современные урбанистические решения, выразительные фасады и продуманную организацию пространства. Дома расположены таким образом, чтобы во дворах было больше естественного света, а жители могли наслаждаться уютной и приватной атмосферой.
+
+Транспортная доступность позволяет быстро добраться как до Москвы, так и до ключевых объектов Балашихи. До станции метро «Щёлковская» можно доехать примерно за 25 минут на автомобиле, до железнодорожной станции Балашиха - за 11 минут. Близость Щёлковского шоссе обеспечивает удобный выезд в сторону столицы и других районов Подмосковья.
+
+На территории комплекса предусмотрена развитая инфраструктура для комфортной жизни всей семьи. Проект включает школу на 1500 учащихся, четыре детских сада и три поликлиники. На первых этажах домов располагаются магазины, кафе, салоны красоты, пункты выдачи заказов и другие сервисы, необходимые каждый день.
+
+Особое внимание уделено благоустройству территории. Просторные дворы объединяют детские игровые площадки, спортивные зоны и места для отдыха. Озеленение, прогулочные маршруты и продуманное зонирование создают комфортную среду для прогулок, активного образа жизни и спокойного отдыха рядом с домом.
+
+Для жителей предусмотрены стильные лобби с современным дизайном и зонами ожидания с мягкой мебелью. Входные группы адаптированы для маломобильных жителей и семей с детьми, а современные лифты обеспечивают дополнительный комфорт в повседневной жизни.
+
+В комплексе представлен широкий выбор квартир - от компактных студий до просторных трёхкомнатных вариантов. Многие планировки предусматривают возможность гибкой организации пространства, позволяя адаптировать квартиру под индивидуальные потребности семьи. Также доступны квартиры с балконами и лоджиями.
+
+Особенности комплекса:
+• Природное окружение с лесами и водоёмами рядом
+• Школа на 1500 мест, четыре детских сада и три поликлиники
+• Благоустроенные дворы с игровыми и спортивными зонами
+• Разнообразные планировки квартир
+
+Расположение комплекса:
+• 8 км от МКАД по Щёлковскому шоссе
+• 25 минут на автомобиле до метро «Щёлковская»
+• 11 минут на автомобиле до станции «Балашиха»</description>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/12/9c27c6ceee64d62e.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/12/f6b9d0427817915e.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/12/b04169b374f92671.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/12/8fd53799fb95f3b0.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/12/5f15ac06fcee9141.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/12/a86f35c7c9884181.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/12/e824a96a59f85ba8.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/12/4c94c5186ee4ee69.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/12/499ec3fc8c6b99ba.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/12/5e12f2f2f4e24d5c.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/12/d6e5d6a6146d88c0.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/12/bef5c8b80e172fb2.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/12/06b63fd644cc8e35.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/12/732b867d0f8288f3.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/12/b95bad9ea7b58bfd.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/12/9096666df024d832.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/12/170f87bf882bc4ba.jpg</image>
+    <image>https://dmgg733.github.io/realty-tmp-repo/tmp-feed/1/photos/12/9d5ef0fc618dc197.jpg</image>
   </offer>
 </realty-feed>
